@@ -721,8 +721,9 @@ nav a:hover {
 
 .about-stats-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(140px, 200px));
+  justify-content: center;
+  gap: 1.25rem;
   width: 100%;
 }
 
