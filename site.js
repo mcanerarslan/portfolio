@@ -108,6 +108,13 @@
       project_8_tag_3: 'Shell Scripting',
       project_8_tag_4: 'Algorithms',
       project_admin_badge: 'Admin Panel Included',
+      projects_portfolio_badge: 'Client Portfolio Showcase',
+      projects_filter_all: 'All Projects',
+      projects_filter_web: 'Live Web & Client Platforms',
+      projects_filter_systems: 'Systems & Algorithms',
+      project_btn_live: 'Live Site',
+      project_btn_preview: 'Preview',
+      project_live_status: 'Live',
       experience_title: 'Experience',
       experience_education: 'Education',
       experience_community: 'Community',
@@ -289,6 +296,13 @@
       project_8_tag_3: 'Shell Script',
       project_8_tag_4: 'Algoritmalar',
       project_admin_badge: 'Admin Paneli Mevcut',
+      projects_portfolio_badge: 'Canlı Portföy & Müşteri Projeleri',
+      projects_filter_all: 'Tüm Projeler',
+      projects_filter_web: 'Canlı Web & Müşteri Platformları',
+      projects_filter_systems: 'Sistem & Algoritma',
+      project_btn_live: 'Canlı Site',
+      project_btn_preview: 'Büyüt',
+      project_live_status: 'Canlı',
       experience_title: 'Deneyim',
       experience_education: 'Eğitim',
       experience_community: 'Topluluk',
@@ -662,11 +676,98 @@
     });
   };
 
+  const initProjectFilters = () => {
+    const filterButtons = document.querySelectorAll('.project-filter-btn');
+    const projectCards = document.querySelectorAll('.project-card[data-category]');
+
+    if (!filterButtons.length || !projectCards.length) return;
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        projectCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            card.classList.remove('is-hidden');
+          } else {
+            card.classList.add('is-hidden');
+          }
+        });
+      });
+    });
+  };
+
+  const initPortfolioLightbox = () => {
+    const lightbox = document.querySelector('.portfolio-lightbox');
+    if (!lightbox) return;
+
+    const lightboxImg = lightbox.querySelector('.portfolio-lightbox__body img');
+    const lightboxTitle = lightbox.querySelector('.portfolio-lightbox__title-text');
+    const lightboxLiveLink = lightbox.querySelector('.portfolio-lightbox__live-btn');
+    const closeButtons = lightbox.querySelectorAll('[data-lightbox-close]');
+
+    const openLightbox = (imgSrc, title, liveUrl) => {
+      if (lightboxImg) lightboxImg.src = imgSrc;
+      if (lightboxTitle) lightboxTitle.textContent = title || '';
+      if (lightboxLiveLink) {
+        if (liveUrl) {
+          lightboxLiveLink.href = liveUrl;
+          lightboxLiveLink.style.display = 'inline-flex';
+        } else {
+          lightboxLiveLink.style.display = 'none';
+        }
+      }
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeLightbox = () => {
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    };
+
+    document.querySelectorAll('[data-preview-img]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const imgSrc = btn.getAttribute('data-preview-img');
+        const title = btn.getAttribute('data-preview-title');
+        const liveUrl = btn.getAttribute('data-preview-live');
+        openLightbox(imgSrc, title, liveUrl);
+      });
+    });
+
+    closeButtons.forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        closeLightbox();
+      });
+    });
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('active')) {
+        closeLightbox();
+      }
+    });
+  };
+
   document.addEventListener('DOMContentLoaded', () => {
     initTheme();
     initLanguage();
     initNavigation();
     initLanguageToggle();
+    initProjectFilters();
+    initPortfolioLightbox();
 
     const themeToggle = document.querySelector('.theme-toggle');
     if (themeToggle) {

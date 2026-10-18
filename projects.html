@@ -59,145 +59,410 @@
 
 
         <section id="project">
+            <div style="text-align: center; margin-bottom: 0.5rem;">
+                <span class="projects-hero-badge"><i class="ri-sparkling-fill"></i> <span data-i18n="projects_portfolio_badge">Canlı Portföy & Müşteri Projeleri</span></span>
+            </div>
             <h1 class="section-title" data-i18n="projects_title">Projects</h1>
             <p class="section-paragraph" data-i18n="projects_subtitle">Some current projects I'm working on.</p>
+
+            <div class="project-filter-tabs">
+                <button type="button" class="project-filter-btn active" data-filter="all">
+                    <i class="ri-apps-2-line"></i> <span data-i18n="projects_filter_all">Tüm Projeler</span>
+                </button>
+                <button type="button" class="project-filter-btn" data-filter="web">
+                    <i class="ri-global-line"></i> <span data-i18n="projects_filter_web">Canlı Web & Müşteri Platformları</span>
+                </button>
+                <button type="button" class="project-filter-btn" data-filter="systems">
+                    <i class="ri-terminal-box-line"></i> <span data-i18n="projects_filter_systems">Sistem & Algoritma</span>
+                </button>
+            </div>
+
             <div class="project-container">
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_4_title">Kurtköy Emlakçısı</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_4_kicker">Real Estate Platform & Management Panel</p>
-                        <p data-i18n="project_4_desc">A comprehensive corporate web portal and admin management system for real estate consultancy in Kurtköy. Includes active property listings, valuation tools, financial calculators, dynamic CRM lead capture, and an administrative control panel for portfolio management.</p>
+                <div class="project-card" data-category="web">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-lock-2-line"></i>
+                                <span>kurtkoyemlakcisi.com</span>
+                            </div>
+                            <div class="mockup-status">
+                                <span class="pulse-dot"></span>
+                                <span data-i18n="project_live_status">Canlı</span>
+                            </div>
+                        </div>
+                        <div class="mockup-viewport">
+                            <img src="assets/projects/kurtkoyemlakcisi.png" alt="Kurtköy Emlakçısı Önizleme" loading="lazy">
+                            <div class="mockup-overlay">
+                                <a href="http://kurtkoyemlakcisi.com/" target="_blank" rel="noopener noreferrer" class="mockup-overlay-btn mockup-overlay-btn--primary">
+                                    <i class="ri-external-link-line"></i> <span data-i18n="project_btn_live">Canlı Site</span>
+                                </a>
+                                <button type="button" class="mockup-overlay-btn mockup-overlay-btn--secondary" data-preview-img="assets/projects/kurtkoyemlakcisi.png" data-preview-title="Kurtköy Emlakçısı - Gayrimenkul Portalı" data-preview-live="http://kurtkoyemlakcisi.com/">
+                                    <i class="ri-zoom-in-line"></i> <span data-i18n="project_btn_preview">Büyüt</span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_4_tag_1">Web Platform</span>
-                        <span data-i18n="project_4_tag_2">Admin Panel</span>
-                        <span data-i18n="project_4_tag_3">Real Estate CRM</span>
-                        <span data-i18n="project_4_tag_4">Responsive UI</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
-                        <a href="http://kurtkoyemlakcisi.com/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Siteyi Ziyaret Et" aria-label="Canlı Site"><i class="ri-external-link-line"></i></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_5_title">Lastikman</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_5_kicker">Tire Services E-Commerce & Service Platform</p>
-                        <p data-i18n="project_5_desc">A modern automotive service platform designed for mobile tire repair, seasonal tire change, and tire sales. Features interactive service booking, product catalog filtering, emergency road assistance integration, and a dedicated back-office admin dashboard.</p>
-                    </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_5_tag_1">E-Commerce</span>
-                        <span data-i18n="project_5_tag_2">Admin Dashboard</span>
-                        <span data-i18n="project_5_tag_3">Booking System</span>
-                        <span data-i18n="project_5_tag_4">Cloudflare Pages</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
-                        <a href="https://lastikman.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Siteyi Ziyaret Et" aria-label="Canlı Site"><i class="ri-external-link-line"></i></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_6_title">DriveWise - BTK Hackathon 2026</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_6_kicker">AI-Powered Smart Car Rental & Route Assistant</p>
-                        <p data-i18n="project_6_desc">An AI assistant developed for the BTK Hackathon that transforms car rental into an intelligent route and trip-based experience. Analyzes passengers, terrain, luggage, and budget to recommend the best vehicle with explainable Gemini AI insights and a complete operational management panel.</p>
-                    </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_6_tag_1">React & Vite</span>
-                        <span data-i18n="project_6_tag_2">Google Gemini AI</span>
-                        <span data-i18n="project_6_tag_3">Admin Panel</span>
-                        <span data-i18n="project_6_tag_4">Google Routes API</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
-                        <a href="https://github.com/mcanerarslan/DriveWise-btk-hackathon-2026" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
-                        <a href="https://btk-hackathon-2026.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Demo" aria-label="Canlı Demo"><i class="ri-external-link-line"></i></a>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_4_title">Kurtköy Emlakçısı</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_4_kicker">Real Estate Platform & Management Panel</p>
+                            <p data-i18n="project_4_desc">A comprehensive corporate web portal and admin management system for real estate consultancy in Kurtköy. Includes active property listings, valuation tools, financial calculators, dynamic CRM lead capture, and an administrative control panel for portfolio management.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_4_tag_1">Web Platform</span>
+                            <span data-i18n="project_4_tag_2">Admin Panel</span>
+                            <span data-i18n="project_4_tag_3">Real Estate CRM</span>
+                            <span data-i18n="project_4_tag_4">Responsive UI</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
+                            <a href="http://kurtkoyemlakcisi.com/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Siteyi Ziyaret Et" aria-label="Canlı Site"><i class="ri-external-link-line"></i></a>
+                        </div>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_7_title">Berat Çiçekçilik (Flowers Web)</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_7_kicker">Next.js 3D Vitrine & Florist Admin Ecosystem</p>
-                        <p data-i18n="project_7_desc">A modern flower e-commerce storefront and store management ecosystem. Built with Next.js 16 (App Router), Tailwind CSS 3D transform cards, Supabase PostgreSQL with real-time order notifications, and an ASP.NET Core Web API backend with a complete administrative control panel.</p>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-lock-2-line"></i>
+                                <span>lastikman.pages.dev</span>
+                            </div>
+                            <div class="mockup-status">
+                                <span class="pulse-dot"></span>
+                                <span data-i18n="project_live_status">Canlı</span>
+                            </div>
+                        </div>
+                        <div class="mockup-viewport">
+                            <img src="assets/projects/lastikman.png" alt="Lastikman Servis Platformu Önizleme" loading="lazy">
+                            <div class="mockup-overlay">
+                                <a href="https://lastikman.pages.dev/" target="_blank" rel="noopener noreferrer" class="mockup-overlay-btn mockup-overlay-btn--primary">
+                                    <i class="ri-external-link-line"></i> <span data-i18n="project_btn_live">Canlı Site</span>
+                                </a>
+                                <button type="button" class="mockup-overlay-btn mockup-overlay-btn--secondary" data-preview-img="assets/projects/lastikman.png" data-preview-title="Lastikman - E-Ticaret & Servis Platformu" data-preview-live="https://lastikman.pages.dev/">
+                                    <i class="ri-zoom-in-line"></i> <span data-i18n="project_btn_preview">Büyüt</span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_7_tag_1">Next.js 16</span>
-                        <span data-i18n="project_7_tag_2">Supabase Realtime</span>
-                        <span data-i18n="project_7_tag_3">Admin Kontrol Paneli</span>
-                        <span data-i18n="project_7_tag_4">ASP.NET Core</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
-                        <a href="https://flowerswebsite.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Siteyi Ziyaret Et" aria-label="Canlı Site"><i class="ri-external-link-line"></i></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_8_title">42 Türkiye - Piscine (C & Shell)</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_8_kicker">Intensive C Programming & Peer-to-Peer Piscine</p>
-                        <p data-i18n="project_8_desc">An intensive 26-day coding boot camp at 42 Kocaeli (Bilişim Vadisi). Comprises low-level C projects (pointers, memory management, recursion, algorithms), Unix Shell scripting, and weekly competitive exams rooted in the "learning-to-learn" and peer-learning philosophy.</p>
-                    </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_8_tag_1">C Language</span>
-                        <span data-i18n="project_8_tag_2">Pointers & Memory</span>
-                        <span data-i18n="project_8_tag_3">Shell Scripting</span>
-                        <span data-i18n="project_8_tag_4">Algorithms</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <a href="https://github.com/mcanerarslan/42-piscine" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_1_title">Tic-Tac-Toe Java Swing</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_1_kicker">OOP & GUI Development</p>
-                        <p data-i18n="project_1_desc">A modern desktop implementation of the classic Tic-Tac-Toe game built with Java. This project emphasizes robust game logic and responsive UI design. Key features include real-time win-condition algorithms, interactive grid buttons, and a polished aesthetic that moves beyond the standard Java look-and-feel.</p>
-                    </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_1_tag_1">Java</span>
-                        <span data-i18n="project_1_tag_2">Swing</span>
-                        <span data-i18n="project_1_tag_3">OOP</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <a href="https://github.com/mcanerarslan/tick-tack-toe-java-swing" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_2_title">Fishing Simulator (Java Swing)</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_2_kicker">Desktop-based Simulation & Economy Engine</p>
-                        <p data-i18n="project_2_desc">An interactive desktop application that simulates a fishing ecosystem. Built with Java Swing, it includes a fully functional store for equipment, player statistics tracking, and persistent data storage. This project showcases the ability to transform complex back-end logic into a user-friendly graphical interface.</p>
-                    </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_2_tag_1">Java</span>
-                        <span data-i18n="project_2_tag_2">Swing</span>
-                        <span data-i18n="project_2_tag_3">File I/O</span>
-                        <span data-i18n="project_2_tag_4">OOP</span>
-                        <span data-i18n="project_2_tag_5">Game Economy</span>
-                    </div>
-                    <div class="project-card-buttons">
-                        <a href="https://github.com/mcanerarslan/balik-tutma-oyunu" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_5_title">Lastikman</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_5_kicker">Tire Services E-Commerce & Service Platform</p>
+                            <p data-i18n="project_5_desc">A modern automotive service platform designed for mobile tire repair, seasonal tire change, and tire sales. Features interactive service booking, product catalog filtering, emergency road assistance integration, and a dedicated back-office admin dashboard.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_5_tag_1">E-Commerce</span>
+                            <span data-i18n="project_5_tag_2">Admin Dashboard</span>
+                            <span data-i18n="project_5_tag_3">Booking System</span>
+                            <span data-i18n="project_5_tag_4">Cloudflare Pages</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
+                            <a href="https://lastikman.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Siteyi Ziyaret Et" aria-label="Canlı Site"><i class="ri-external-link-line"></i></a>
+                        </div>
                     </div>
                 </div>
-                <div class="project-card">
-                    <div class="project-card-title" data-i18n="project_3_title">Python Vocabulary Trainer</div>
-                    <div class="project-card-description">
-                        <p data-i18n="project_3_kicker">Python-Based Educational Automation</p>
-                        <p data-i18n="project_3_desc">A lightweight Python application for efficient memorization. Features dynamic question sampling, real-time validation, and session summaries. Showcases clean scripting, modular loops, and stylized terminal UX for a focused learning experience.</p>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-lock-2-line"></i>
+                                <span>btk-hackathon-2026.pages.dev</span>
+                            </div>
+                            <div class="mockup-status">
+                                <span class="pulse-dot"></span>
+                                <span data-i18n="project_live_status">Canlı</span>
+                            </div>
+                        </div>
+                        <div class="mockup-viewport">
+                            <img src="assets/projects/btk-hackathon.png" alt="DriveWise BTK Hackathon Önizleme" loading="lazy">
+                            <div class="mockup-overlay">
+                                <a href="https://btk-hackathon-2026.pages.dev/" target="_blank" rel="noopener noreferrer" class="mockup-overlay-btn mockup-overlay-btn--primary">
+                                    <i class="ri-external-link-line"></i> <span data-i18n="project_btn_live">Canlı Demo</span>
+                                </a>
+                                <button type="button" class="mockup-overlay-btn mockup-overlay-btn--secondary" data-preview-img="assets/projects/btk-hackathon.png" data-preview-title="DriveWise - BTK Hackathon 2026 AI Assistant" data-preview-live="https://btk-hackathon-2026.pages.dev/">
+                                    <i class="ri-zoom-in-line"></i> <span data-i18n="project_btn_preview">Büyüt</span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                    <div class="project-tags">
-                        <span data-i18n="project_3_tag_1">Python</span>
-                        <span data-i18n="project_3_tag_2">Automation</span>
-                        <span data-i18n="project_3_tag_3">Data Structures</span>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_6_title">DriveWise - BTK Hackathon 2026</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_6_kicker">AI-Powered Smart Car Rental & Route Assistant</p>
+                            <p data-i18n="project_6_desc">An AI assistant developed for the BTK Hackathon that transforms car rental into an intelligent route and trip-based experience. Analyzes passengers, terrain, luggage, and budget to recommend the best vehicle with explainable Gemini AI insights and a complete operational management panel.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_6_tag_1">React & Vite</span>
+                            <span data-i18n="project_6_tag_2">Google Gemini AI</span>
+                            <span data-i18n="project_6_tag_3">Admin Panel</span>
+                            <span data-i18n="project_6_tag_4">Google Routes API</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
+                            <a href="https://github.com/mcanerarslan/DriveWise-btk-hackathon-2026" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                            <a href="https://btk-hackathon-2026.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Demo" aria-label="Canlı Demo"><i class="ri-external-link-line"></i></a>
+                        </div>
                     </div>
-                    <div class="project-card-buttons">
-                        <a href="https://github.com/mcanerarslan/kelime-ezberle" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                </div>
+
+                <div class="project-card" data-category="web">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-lock-2-line"></i>
+                                <span>flowerswebsite.pages.dev</span>
+                            </div>
+                            <div class="mockup-status">
+                                <span class="pulse-dot"></span>
+                                <span data-i18n="project_live_status">Canlı</span>
+                            </div>
+                        </div>
+                        <div class="mockup-viewport">
+                            <img src="assets/projects/flowerswebsite.png" alt="Berat Çiçekçilik Vitrin Önizleme" loading="lazy">
+                            <div class="mockup-overlay">
+                                <a href="https://flowerswebsite.pages.dev/" target="_blank" rel="noopener noreferrer" class="mockup-overlay-btn mockup-overlay-btn--primary">
+                                    <i class="ri-external-link-line"></i> <span data-i18n="project_btn_live">Canlı Site</span>
+                                </a>
+                                <button type="button" class="mockup-overlay-btn mockup-overlay-btn--secondary" data-preview-img="assets/projects/flowerswebsite.png" data-preview-title="Berat Çiçekçilik - Next.js 3D Vitrin & Admin" data-preview-live="https://flowerswebsite.pages.dev/">
+                                    <i class="ri-zoom-in-line"></i> <span data-i18n="project_btn_preview">Büyüt</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_7_title">Berat Çiçekçilik (Flowers Web)</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_7_kicker">Next.js 3D Vitrine & Florist Admin Ecosystem</p>
+                            <p data-i18n="project_7_desc">A modern flower e-commerce storefront and store management ecosystem. Built with Next.js 16 (App Router), Tailwind CSS 3D transform cards, Supabase PostgreSQL with real-time order notifications, and an ASP.NET Core Web API backend with a complete administrative control panel.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_7_tag_1">Next.js 16</span>
+                            <span data-i18n="project_7_tag_2">Supabase Realtime</span>
+                            <span data-i18n="project_7_tag_3">Admin Kontrol Paneli</span>
+                            <span data-i18n="project_7_tag_4">ASP.NET Core</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <span class="project-admin-badge"><i class="ri-shield-keyhole-line"></i> <span data-i18n="project_admin_badge">Admin Paneli Mevcut</span></span>
+                            <a href="https://flowerswebsite.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-link-icon" title="Canlı Siteyi Ziyaret Et" aria-label="Canlı Site"><i class="ri-external-link-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="systems">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-terminal-line"></i>
+                                <span>42-kocaeli: ~/c-piscine</span>
+                            </div>
+                            <div class="mockup-status" style="color: #38bdf8;">
+                                <i class="ri-check-double-line"></i> C & Shell
+                            </div>
+                        </div>
+                        <div class="mockup-viewport mockup-viewport--code">
+                            <div class="code-line"><span class="code-prompt">42@kocaeli:~$</span> <span class="code-cmd">gcc -Wall -Wextra -Werror ft_*.c</span></div>
+                            <div class="code-line"><span class="code-comment">// Intensive C boot camp: pointers, memory, recursion</span></div>
+                            <div class="code-line"><span class="code-highlight">void</span> ft_putchar(<span class="code-highlight">char</span> c);</div>
+                            <div class="code-line"><span class="code-highlight">char</span> *ft_strdup(<span class="code-highlight">const char</span> *s);</div>
+                            <div class="code-line"><span class="code-success">✓ Moulinette & Norminette validation: 100% OK</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_8_title">42 Türkiye - Piscine (C & Shell)</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_8_kicker">Intensive C Programming & Peer-to-Peer Piscine</p>
+                            <p data-i18n="project_8_desc">An intensive 26-day coding boot camp at 42 Kocaeli (Bilişim Vadisi). Comprises low-level C projects (pointers, memory management, recursion, algorithms), Unix Shell scripting, and weekly competitive exams rooted in the "learning-to-learn" and peer-learning philosophy.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_8_tag_1">C Language</span>
+                            <span data-i18n="project_8_tag_2">Pointers & Memory</span>
+                            <span data-i18n="project_8_tag_3">Shell Scripting</span>
+                            <span data-i18n="project_8_tag_4">Algorithms</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <a href="https://github.com/mcanerarslan/42-piscine" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="systems">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-window-line"></i>
+                                <span>TicTacToeApp.java</span>
+                            </div>
+                            <div class="mockup-status" style="color: #fbbf24;">
+                                <i class="ri-gamepad-line"></i> Java GUI
+                            </div>
+                        </div>
+                        <div class="mockup-viewport mockup-viewport--code">
+                            <div class="code-line"><span class="code-comment">// Java Swing OOP Architecture</span></div>
+                            <div class="code-line"><span class="code-highlight">public class</span> <span class="code-cmd">TicTacToe</span> <span class="code-highlight">extends</span> JFrame {</div>
+                            <div class="code-line">&nbsp;&nbsp;<span class="code-highlight">private</span> BoardGrid grid = <span class="code-highlight">new</span> BoardGrid(3, 3);</div>
+                            <div class="code-line">&nbsp;&nbsp;<span class="code-comment">// Realtime win-condition check & minimax logic</span></div>
+                            <div class="code-line"><span class="code-success">✓ GUI Rendered: [ X | O | X ] - Player 1 Wins!</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_1_title">Tic-Tac-Toe Java Swing</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_1_kicker">OOP & GUI Development</p>
+                            <p data-i18n="project_1_desc">A modern desktop implementation of the classic Tic-Tac-Toe game built with Java. This project emphasizes robust game logic and responsive UI design. Key features include real-time win-condition algorithms, interactive grid buttons, and a polished aesthetic that moves beyond the standard Java look-and-feel.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_1_tag_1">Java</span>
+                            <span data-i18n="project_1_tag_2">Swing</span>
+                            <span data-i18n="project_1_tag_3">OOP</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <a href="https://github.com/mcanerarslan/tick-tack-toe-java-swing" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="systems">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-window-line"></i>
+                                <span>FishingSim.java</span>
+                            </div>
+                            <div class="mockup-status" style="color: #60a5fa;">
+                                <i class="ri-exchange-dollar-line"></i> Economy
+                            </div>
+                        </div>
+                        <div class="mockup-viewport mockup-viewport--code">
+                            <div class="code-line"><span class="code-comment">// Desktop Simulation & File Storage Engine</span></div>
+                            <div class="code-line"><span class="code-highlight">Inventory</span> inv = player.getInventory();</div>
+                            <div class="code-line">inv.addFish(<span class="code-cmd">"Legendary Salmon"</span>, 18.4);</div>
+                            <div class="code-line">Marketplace.sell(inv, <span class="code-highlight">+350 Gold</span>);</div>
+                            <div class="code-line"><span class="code-success">✓ Player Save File Synchronized (Persistent G/Ç)</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_2_title">Fishing Simulator (Java Swing)</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_2_kicker">Desktop-based Simulation & Economy Engine</p>
+                            <p data-i18n="project_2_desc">An interactive desktop application that simulates a fishing ecosystem. Built with Java Swing, it includes a fully functional store for equipment, player statistics tracking, and persistent data storage. This project showcases the ability to transform complex back-end logic into a user-friendly graphical interface.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_2_tag_1">Java</span>
+                            <span data-i18n="project_2_tag_2">Swing</span>
+                            <span data-i18n="project_2_tag_3">File I/O</span>
+                            <span data-i18n="project_2_tag_4">OOP</span>
+                            <span data-i18n="project_2_tag_5">Game Economy</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <a href="https://github.com/mcanerarslan/balik-tutma-oyunu" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="systems">
+                    <div class="project-mockup">
+                        <div class="mockup-bar">
+                            <div class="mockup-dots">
+                                <span class="mockup-dot mockup-dot--red"></span>
+                                <span class="mockup-dot mockup-dot--yellow"></span>
+                                <span class="mockup-dot mockup-dot--green"></span>
+                            </div>
+                            <div class="mockup-address">
+                                <i class="ri-terminal-line"></i>
+                                <span>python vocab_trainer.py</span>
+                            </div>
+                            <div class="mockup-status" style="color: #a78bfa;">
+                                <i class="ri-code-s-slash-line"></i> Python
+                            </div>
+                        </div>
+                        <div class="mockup-viewport mockup-viewport--code">
+                            <div class="code-line"><span class="code-prompt">$</span> <span class="code-cmd">python3 vocab_trainer.py --session study</span></div>
+                            <div class="code-line"><span class="code-comment"># Sampling dynamic question set from vocabulary DB</span></div>
+                            <div class="code-line"><span class="code-prompt">Q12/12:</span> "resilient" -> <span class="code-highlight">"dirençli, esnek"</span></div>
+                            <div class="code-line"><span class="code-cmd">[CORRECT!]</span> Streak: 12 in a row 🔥</div>
+                            <div class="code-line"><span class="code-success">✓ Session complete: 100% Score saved!</span></div>
+                        </div>
+                    </div>
+                    <div class="project-card-content">
+                        <div class="project-card-title" data-i18n="project_3_title">Python Vocabulary Trainer</div>
+                        <div class="project-card-description">
+                            <p data-i18n="project_3_kicker">Python-Based Educational Automation</p>
+                            <p data-i18n="project_3_desc">A lightweight Python application for efficient memorization. Features dynamic question sampling, real-time validation, and session summaries. Showcases clean scripting, modular loops, and stylized terminal UX for a focused learning experience.</p>
+                        </div>
+                        <div class="project-tags">
+                            <span data-i18n="project_3_tag_1">Python</span>
+                            <span data-i18n="project_3_tag_2">Automation</span>
+                            <span data-i18n="project_3_tag_3">Data Structures</span>
+                        </div>
+                        <div class="project-card-buttons">
+                            <a href="https://github.com/mcanerarslan/kelime-ezberle" target="_blank" rel="noopener noreferrer" class="project-github-link" title="GitHub Deposu" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+    </div>
 
+    <!-- Portfolio Lightbox Modal -->
+    <div class="portfolio-lightbox" role="dialog" aria-modal="true" aria-label="Proje Ekran Görüntüsü Önizlemesi">
+        <div class="portfolio-lightbox__dialog">
+            <div class="portfolio-lightbox__header">
+                <div class="portfolio-lightbox__title">
+                    <i class="ri-macbook-line"></i>
+                    <span class="portfolio-lightbox__title-text">Proje Önizlemesi</span>
+                </div>
+                <div class="portfolio-lightbox__actions">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="portfolio-lightbox__live-btn">
+                        <i class="ri-external-link-line"></i> <span data-i18n="project_btn_live">Canlı Site</span>
+                    </a>
+                    <button type="button" class="portfolio-lightbox__close" data-lightbox-close aria-label="Kapat">
+                        <i class="ri-close-line"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="portfolio-lightbox__body">
+                <img src="" alt="Proje Ekran Görüntüsü">
+            </div>
+        </div>
     </div>
     <footer>
 
