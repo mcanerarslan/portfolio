@@ -20,6 +20,7 @@
         })();
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="stylesheet" href="style.css">
     <title data-i18n="page_title_home">My Portfolio WebPage</title>
     <script src="site.js" defer></script>
@@ -81,34 +82,151 @@
         </section>
         <section id="about">
             <h1 class="section-title" data-i18n="about_title">About Me</h1>
-            <div class="profile-photo profile-photo--about"></div>
-            <p data-i18n="about_text">
-                I am a Computer Engineering student at Istanbul Okan University. I completed
-                the English Preparatory Program during the 2023-2024 academic year. I am
-                currently strengthening my software development fundamentals by working
-                with Python, C, C#, and Java. My goal is to evolve into a Full Stack
-                Developer, and I have a deep interest in software development, problem-solving,
-                and emerging technologies. I am eager to enhance my technical skills and
-                teamwork competencies through internships and hands-on projects.
-            </p>
+            <div class="about-wrapper">
+                <div class="about-photo-col">
+                    <div class="profile-photo profile-photo--about"></div>
+                    <div class="about-badge"><i class="ri-map-pin-2-fill"></i> Istanbul, TR</div>
+                </div>
+                <div class="about-text-col">
+                    <p data-i18n="about_text">
+                        I am a Computer Engineering student at Istanbul Okan University. I completed
+                        the English Preparatory Program during the 2023-2024 academic year. I am
+                        currently strengthening my software development fundamentals by working
+                        with Python, C, C#, and Java. My goal is to evolve into a Full Stack
+                        Developer, and I have a deep interest in software development, problem-solving,
+                        and emerging technologies. I am eager to enhance my technical skills and
+                        teamwork competencies through internships and hands-on projects.
+                    </p>
+                    <div class="about-stats-row">
+                        <div class="about-stat">
+                            <span class="about-stat-num">42</span>
+                            <span class="about-stat-label">Türkiye Pisciner</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="about-stat-num">8+</span>
+                            <span class="about-stat-label">Projects Built</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="about-stat-num">Full Stack</span>
+                            <span class="about-stat-label">Learner & Builder</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
         </section>
         <section id="skill">
-            <h1 class="section-title" data-i18n="skills_title">Skills</h1>
-            <div class="skill">
-                <div class="skill-tags">
-                    <span>Python</span>
-                    <span>Java</span>
-                    <span>C</span>
-                    <span>C#</span>
-                    <span>React</span>
-                    <span>JavaScript</span>
-                    <span>HTML5</span>
-                    <span>CSS3</span>
-                    <span>SQL / SQLite</span>
-                    <span>Git & GitHub</span>
-                    <span>Docker (Basic)</span>
-                    <span>ASP.NET Core</span>
+            <h1 class="section-title" data-i18n="skills_title">Skills & Technologies</h1>
+            <p class="section-paragraph" data-i18n="skills_subtitle">Technologies, development tools, and AI ecosystems I actively use.</p>
+            
+            <div class="skills-showcase">
+                <!-- Group 1: Programming & Web -->
+                <div class="skill-category-block">
+                    <h3 class="skill-category-title"><i class="ri-code-s-slash-line"></i> <span data-i18n="skills_cat_languages">Programming & Web</span></h3>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <i class="devicon-python-plain colored"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-java-plain colored"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-c-plain colored"></i>
+                            <span>C</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-csharp-plain colored"></i>
+                            <span>C#</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-react-original colored"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-javascript-plain colored"></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-html5-plain colored"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-css3-plain colored"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-dotnetcore-plain colored"></i>
+                            <span>ASP.NET Core</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 2: Databases & Tools -->
+                <div class="skill-category-block">
+                    <h3 class="skill-category-title"><i class="ri-tools-line"></i> <span data-i18n="skills_cat_tools">Databases & Developer Tools</span></h3>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <i class="devicon-git-plain colored"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-github-original"></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-docker-plain colored"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-sqlite-plain colored"></i>
+                            <span>SQLite</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-mysql-plain colored"></i>
+                            <span>SQL / DB</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-supabase-plain colored"></i>
+                            <span>Supabase</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-vscode-plain colored"></i>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="tech-card">
+                            <i class="devicon-bash-plain"></i>
+                            <span>Unix & Shell</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 3: AI & Productivity Tools -->
+                <div class="skill-category-block">
+                    <h3 class="skill-category-title"><i class="ri-sparkling-fill" style="color: #a78bfa;"></i> <span data-i18n="skills_cat_ai">AI Tools & Productivity</span></h3>
+                    <div class="tech-grid">
+                        <div class="tech-card tech-card--ai">
+                            <i class="ri-gemini-fill" style="color: #60a5fa;"></i>
+                            <span>Gemini API</span>
+                        </div>
+                        <div class="tech-card tech-card--ai">
+                            <i class="ri-openai-fill" style="color: #34d399;"></i>
+                            <span>ChatGPT</span>
+                        </div>
+                        <div class="tech-card tech-card--ai">
+                            <i class="ri-cpu-line" style="color: #c084fc;"></i>
+                            <span>Claude</span>
+                        </div>
+                        <div class="tech-card tech-card--ai">
+                            <i class="ri-terminal-box-line" style="color: #38bdf8;"></i>
+                            <span>Cursor / Antigravity</span>
+                        </div>
+                        <div class="tech-card tech-card--ai">
+                            <i class="ri-robot-2-line" style="color: #fbbf24;"></i>
+                            <span>AI Prompt Eng.</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
