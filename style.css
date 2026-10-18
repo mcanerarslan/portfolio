@@ -1349,15 +1349,14 @@ footer {
   font-size: 1.35rem;
   line-height: 1;
   flex-shrink: 0;
-  transition: transform 0.25s ease, color 0.25s ease;
+  transition: transform 0.25s ease;
+}
+
+.tech-card i:not(.colored):not([style*="color"]) {
   color: var(--text-bright);
 }
 
-.tech-card i.colored {
-  color: inherit;
-}
-
-html[data-theme="light"] .tech-card i:not(.colored) {
+html[data-theme="light"] .tech-card i:not(.colored):not([style*="color"]) {
   color: #1a202c;
 }
 
