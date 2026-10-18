@@ -67,6 +67,14 @@
       project_3_tag_1: 'Python',
       project_3_tag_2: 'Automation',
       project_3_tag_3: 'Data Structures',
+      project_menu_title: 'menumdijital',
+      project_menu_kicker: 'Digital QR Menu SaaS & Management Platform',
+      project_menu_desc:
+        'A next-generation digital QR menu and ordering management platform built for modern restaurants and cafes. Features a comprehensive back-office management panel for instant category & pricing updates, an interactive mobile PWA menu vitrine, and high-performance cloud infrastructure (co-developed).',
+      project_menu_tag_1: 'Next.js & React',
+      project_menu_tag_2: 'QR Menu SaaS',
+      project_menu_tag_3: 'Admin Panel',
+      project_menu_tag_4: 'PWA & Mobile-First',
       project_4_title: 'Kurtköy Emlakçısı',
       project_4_kicker: 'Real Estate Platform & Management Panel',
       project_4_desc:
@@ -255,6 +263,14 @@
       project_3_tag_1: 'Python',
       project_3_tag_2: 'Otomasyon',
       project_3_tag_3: 'Veri Yapıları',
+      project_menu_title: 'menumdijital',
+      project_menu_kicker: 'Dijital QR Menü & Yönetim Sistemi (SaaS)',
+      project_menu_desc:
+        'Restoran ve kafeler için geliştirilen yeni nesil dijital QR menü ve operasyon platformu. İşletmelerin kategori ve ürün fiyatlarını anlık güncelleyebildiği kapsamlı yönetim paneli, indirme gerektirmeyen etkileşimli mobil PWA menü vitrini ve yüksek hızlı altyapı (ortak geliştirme).',
+      project_menu_tag_1: 'Next.js & React',
+      project_menu_tag_2: 'QR Menü SaaS',
+      project_menu_tag_3: 'Yönetim Paneli',
+      project_menu_tag_4: 'PWA & Mobil Uyumlu',
       project_4_title: 'Kurtköy Emlakçısı',
       project_4_kicker: 'Gayrimenkul Portalı & Yönetim Paneli',
       project_4_desc:
