@@ -1358,6 +1358,22 @@ html[data-theme="light"] .tech-card i:not(.colored) {
   color: #1a202c;
 }
 
+.tech-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tech-level {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+  letter-spacing: 0.02em;
+  opacity: 0.9;
+  line-height: 1;
+}
+
 .tech-card span {
   font-size: 0.86rem;
   font-weight: 600;
