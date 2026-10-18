@@ -790,11 +790,13 @@ nav a:hover {
 
 .projects-page .section-title {
   margin-top: 0.25rem;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0;
+  padding-bottom: 0.45rem;
 }
 
 .projects-page .section-paragraph {
-  margin-bottom: 0.5rem;
+  margin-top: 0.85rem;
+  margin-bottom: 0.65rem;
 }
 
 .projects-page .project-filter-tabs {
